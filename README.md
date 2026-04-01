@@ -24,17 +24,30 @@ It is optimized for "my Mac got hot / slow, what actually caused it?" rather tha
 
 ## Install
 
-Requirements:
+System requirements:
 
 - macOS
 - Python 3.9+
 - `uv` recommended
 
-Setup:
+Install the Python dependencies:
 
 ```bash
 uv sync
 ```
+
+Install optional sensor tools if you want richer temperature data:
+
+```bash
+brew install ismc
+```
+
+Notes:
+
+- `thermtrace` works without these tools, but temperature coverage will be more limited.
+- The bundled Apple Silicon helper is compiled automatically with `clang` on first use when available.
+- `powermetrics` is built into macOS, but full thermal sampling may require `sudo`.
+- `ismc` is the simplest optional dependency to add if you want actual temperature readings without relying on the Apple Silicon helper alone.
 
 Run from source:
 
@@ -140,17 +153,61 @@ If you want the agent to inspect the DB directly with `sqlite3`, tell it explici
 
 Potential sources include:
 
-- the bundled Apple Silicon HID helper
-- `powermetrics`
 - `ismc`
-- `istats`
-- `osx-cpu-temp`
+- `powermetrics`
+- the bundled Apple Silicon HID helper
 
 To inspect what your machine can provide:
 
 ```bash
 uv run thermtrace diagnose-sensors
 ```
+
+## Example Analysis
+
+Below is a sanitized example based on a real local capture from this project database. It is written in the style you would expect from an agent after inspecting the SQLite data.
+
+Scenario:
+
+- run id: `9`
+- duration: about 2 hours 45 minutes
+- samples: `3026`
+- process rows: `121040`
+- temperature rows: `217872`
+- sensor source used in this run: `ismc`
+
+High-level result:
+
+- The hottest sustained load came from an editor stack, not from a short-lived system daemon spike.
+- Two renderer/helper processes from the editor were the main source of pressure across the hottest windows.
+- A Python process was a steady secondary contributor.
+- Browser renderer activity was present, but clearly below the editor renderers during the worst heat intervals.
+- No OS thermal warning was recorded, but the run still reached `96.4C`, which is enough to justify investigation.
+
+Supporting evidence:
+
+- Run average busy CPU was `40.8%`, with a run peak of `63.7%`.
+- Peak recorded temperature was `96.4C`.
+- The built-in analysis flagged `37` hot samples with no thermal warning samples.
+- The hottest temperature samples clustered around `2026-04-01T06:47:58+00:00`, `2026-04-01T06:59:59+00:00`, and `2026-04-01T07:18:31+00:00`.
+
+Sanitized process ranking:
+
+1. Editor renderer A: sustained triple-digit CPU in hot windows, peak about `255%`
+2. Editor renderer B: sustained triple-digit CPU in hot windows, peak about `146%`
+3. Python worker: recurring secondary load, peak about `97%`
+4. Browser renderer: present in the same windows, but much lower, peak about `38%`
+5. Editor plugin/helper: recurring background contributor, peak about `101%`
+
+Example conclusion:
+
+> This run looks like a sustained high-heat editor workload rather than a random macOS thermal event. The strongest evidence is that two editor renderer/helper processes recur across the flagged hot windows and dominate both average and peak CPU. Python contributes meaningfully but remains secondary. Browser renderers are present, but they do not explain the top thermal moments on their own.
+
+What I would do next:
+
+1. Reproduce with the editor open but heavy tabs, extensions, and integrated terminals disabled one group at a time.
+2. Compare a control run with the browser still open, to confirm the browser is not the primary driver.
+3. If needed, use `thermtrace vscode --run-id 9` or direct SQL to split editor load into renderer, plugin host, GPU, and terminal child processes.
 
 ## Repo Structure
 
