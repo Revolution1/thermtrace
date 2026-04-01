@@ -1,0 +1,170 @@
+<svg class="rich-terminal" viewBox="0 0 1336 733.1999999999999" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-190585949-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-190585949-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-190585949-r1 { fill: #68a0b3;font-weight: bold }
+.terminal-190585949-r2 { fill: #c5c8c6 }
+.terminal-190585949-r3 { fill: #608ab1 }
+.terminal-190585949-r4 { fill: #1984e9 }
+.terminal-190585949-r5 { fill: #9a9b99 }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-190585949-clip-terminal">
+      <rect x="0" y="0" width="1316.6" height="682.1999999999999" />
+    </clipPath>
+    <clipPath id="terminal-190585949-line-0">
+    <rect x="0" y="1.5" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-1">
+    <rect x="0" y="25.9" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-2">
+    <rect x="0" y="50.3" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-3">
+    <rect x="0" y="74.7" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-4">
+    <rect x="0" y="99.1" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-5">
+    <rect x="0" y="123.5" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-6">
+    <rect x="0" y="147.9" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-7">
+    <rect x="0" y="172.3" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-8">
+    <rect x="0" y="196.7" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-9">
+    <rect x="0" y="221.1" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-10">
+    <rect x="0" y="245.5" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-11">
+    <rect x="0" y="269.9" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-12">
+    <rect x="0" y="294.3" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-13">
+    <rect x="0" y="318.7" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-14">
+    <rect x="0" y="343.1" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-15">
+    <rect x="0" y="367.5" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-16">
+    <rect x="0" y="391.9" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-17">
+    <rect x="0" y="416.3" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-18">
+    <rect x="0" y="440.7" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-19">
+    <rect x="0" y="465.1" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-20">
+    <rect x="0" y="489.5" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-21">
+    <rect x="0" y="513.9" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-22">
+    <rect x="0" y="538.3" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-23">
+    <rect x="0" y="562.7" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-24">
+    <rect x="0" y="587.1" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-25">
+    <rect x="0" y="611.5" width="1317.6" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-190585949-line-26">
+    <rect x="0" y="635.9" width="1317.6" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1334" height="731.2" rx="8"/><text class="terminal-190585949-title" fill="#c5c8c6" text-anchor="middle" x="667" y="27">Agent&#160;prompt</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-190585949-clip-terminal)">
+    
+    <g class="terminal-190585949-matrix">
+    <text class="terminal-190585949-r1" x="0" y="20" textLength="512.4" clip-path="url(#terminal-190585949-line-0)">$&#160;uv&#160;run&#160;thermtrace&#160;agent-prompt&#160;--run-id&#160;</text><text class="terminal-190585949-r1" x="512.4" y="20" textLength="12.2" clip-path="url(#terminal-190585949-line-0)">1</text><text class="terminal-190585949-r2" x="1317.6" y="20" textLength="12.2" clip-path="url(#terminal-190585949-line-0)">
+</text><text class="terminal-190585949-r2" x="1317.6" y="44.4" textLength="12.2" clip-path="url(#terminal-190585949-line-1)">
+</text><text class="terminal-190585949-r3" x="0" y="68.8" textLength="24.4" clip-path="url(#terminal-190585949-line-2)">╭─</text><text class="terminal-190585949-r3" x="24.4" y="68.8" textLength="549" clip-path="url(#terminal-190585949-line-2)">─────────────────────────────────────────────</text><text class="terminal-190585949-r3" x="573.4" y="68.8" textLength="170.8" clip-path="url(#terminal-190585949-line-2)">&#160;agent-prompt&#160;</text><text class="terminal-190585949-r3" x="744.2" y="68.8" textLength="549" clip-path="url(#terminal-190585949-line-2)">─────────────────────────────────────────────</text><text class="terminal-190585949-r3" x="1293.2" y="68.8" textLength="24.4" clip-path="url(#terminal-190585949-line-2)">─╮</text><text class="terminal-190585949-r2" x="1317.6" y="68.8" textLength="12.2" clip-path="url(#terminal-190585949-line-2)">
+</text><text class="terminal-190585949-r3" x="0" y="93.2" textLength="12.2" clip-path="url(#terminal-190585949-line-3)">│</text><text class="terminal-190585949-r2" x="24.4" y="93.2" textLength="573.4" clip-path="url(#terminal-190585949-line-3)">You&#160;are&#160;analyzing&#160;a&#160;thermtrace&#160;SQLite&#160;database.</text><text class="terminal-190585949-r3" x="1305.4" y="93.2" textLength="12.2" clip-path="url(#terminal-190585949-line-3)">│</text><text class="terminal-190585949-r2" x="1317.6" y="93.2" textLength="12.2" clip-path="url(#terminal-190585949-line-3)">
+</text><text class="terminal-190585949-r3" x="0" y="117.6" textLength="12.2" clip-path="url(#terminal-190585949-line-4)">│</text><text class="terminal-190585949-r2" x="24.4" y="117.6" textLength="902.8" clip-path="url(#terminal-190585949-line-4)">Database&#160;path:&#160;~/Library/Application&#160;Support/thermtrace/thermtrace.sqlite3</text><text class="terminal-190585949-r3" x="1305.4" y="117.6" textLength="12.2" clip-path="url(#terminal-190585949-line-4)">│</text><text class="terminal-190585949-r2" x="1317.6" y="117.6" textLength="12.2" clip-path="url(#terminal-190585949-line-4)">
+</text><text class="terminal-190585949-r3" x="0" y="142" textLength="12.2" clip-path="url(#terminal-190585949-line-5)">│</text><text class="terminal-190585949-r2" x="24.4" y="142" textLength="414.8" clip-path="url(#terminal-190585949-line-5)">Primary&#160;run_id&#160;to&#160;inspect&#160;first:&#160;1</text><text class="terminal-190585949-r3" x="1305.4" y="142" textLength="12.2" clip-path="url(#terminal-190585949-line-5)">│</text><text class="terminal-190585949-r2" x="1317.6" y="142" textLength="12.2" clip-path="url(#terminal-190585949-line-5)">
+</text><text class="terminal-190585949-r3" x="0" y="166.4" textLength="12.2" clip-path="url(#terminal-190585949-line-6)">│</text><text class="terminal-190585949-r3" x="1305.4" y="166.4" textLength="12.2" clip-path="url(#terminal-190585949-line-6)">│</text><text class="terminal-190585949-r2" x="1317.6" y="166.4" textLength="12.2" clip-path="url(#terminal-190585949-line-6)">
+</text><text class="terminal-190585949-r3" x="0" y="190.8" textLength="12.2" clip-path="url(#terminal-190585949-line-7)">│</text><text class="terminal-190585949-r2" x="24.4" y="190.8" textLength="195.2" clip-path="url(#terminal-190585949-line-7)">Schema&#160;overview:</text><text class="terminal-190585949-r3" x="1305.4" y="190.8" textLength="12.2" clip-path="url(#terminal-190585949-line-7)">│</text><text class="terminal-190585949-r2" x="1317.6" y="190.8" textLength="12.2" clip-path="url(#terminal-190585949-line-7)">
+</text><text class="terminal-190585949-r3" x="0" y="215.2" textLength="12.2" clip-path="url(#terminal-190585949-line-8)">│</text><text class="terminal-190585949-r4" x="24.4" y="215.2" textLength="12.2" clip-path="url(#terminal-190585949-line-8)">-</text><text class="terminal-190585949-r2" x="48.8" y="215.2" textLength="866.2" clip-path="url(#terminal-190585949-line-8)">runs(id,&#160;started_at,&#160;ended_at,&#160;hostname,&#160;user_name,&#160;interval_sec,&#160;note)</text><text class="terminal-190585949-r3" x="1305.4" y="215.2" textLength="12.2" clip-path="url(#terminal-190585949-line-8)">│</text><text class="terminal-190585949-r2" x="1317.6" y="215.2" textLength="12.2" clip-path="url(#terminal-190585949-line-8)">
+</text><text class="terminal-190585949-r3" x="0" y="239.6" textLength="12.2" clip-path="url(#terminal-190585949-line-9)">│</text><text class="terminal-190585949-r4" x="24.4" y="239.6" textLength="12.2" clip-path="url(#terminal-190585949-line-9)">-</text><text class="terminal-190585949-r2" x="48.8" y="239.6" textLength="1244.4" clip-path="url(#terminal-190585949-line-9)">samples(id,&#160;run_id,&#160;collected_at,&#160;load_1,&#160;load_5,&#160;load_15,&#160;cpu_user_pct,&#160;cpu_sys_pct,&#160;cpu_idle_pct,&#160;ph</text><text class="terminal-190585949-r3" x="1305.4" y="239.6" textLength="12.2" clip-path="url(#terminal-190585949-line-9)">│</text><text class="terminal-190585949-r2" x="1317.6" y="239.6" textLength="12.2" clip-path="url(#terminal-190585949-line-9)">
+</text><text class="terminal-190585949-r3" x="0" y="264" textLength="12.2" clip-path="url(#terminal-190585949-line-10)">│</text><text class="terminal-190585949-r4" x="24.4" y="264" textLength="12.2" clip-path="url(#terminal-190585949-line-10)">-</text><text class="terminal-190585949-r2" x="48.8" y="264" textLength="634.4" clip-path="url(#terminal-190585949-line-10)">commands(id,&#160;command_hash,&#160;short_name,&#160;command_text)</text><text class="terminal-190585949-r3" x="1305.4" y="264" textLength="12.2" clip-path="url(#terminal-190585949-line-10)">│</text><text class="terminal-190585949-r2" x="1317.6" y="264" textLength="12.2" clip-path="url(#terminal-190585949-line-10)">
+</text><text class="terminal-190585949-r3" x="0" y="288.4" textLength="12.2" clip-path="url(#terminal-190585949-line-11)">│</text><text class="terminal-190585949-r4" x="24.4" y="288.4" textLength="12.2" clip-path="url(#terminal-190585949-line-11)">-</text><text class="terminal-190585949-r2" x="48.8" y="288.4" textLength="1244.4" clip-path="url(#terminal-190585949-line-11)">process_samples(id,&#160;sample_id,&#160;pid,&#160;ppid,&#160;user_name,&#160;cpu_pct,&#160;mem_pct,&#160;state,&#160;cpu_time_seconds,&#160;comman</text><text class="terminal-190585949-r3" x="1305.4" y="288.4" textLength="12.2" clip-path="url(#terminal-190585949-line-11)">│</text><text class="terminal-190585949-r2" x="1317.6" y="288.4" textLength="12.2" clip-path="url(#terminal-190585949-line-11)">
+</text><text class="terminal-190585949-r3" x="0" y="312.8" textLength="12.2" clip-path="url(#terminal-190585949-line-12)">│</text><text class="terminal-190585949-r4" x="24.4" y="312.8" textLength="12.2" clip-path="url(#terminal-190585949-line-12)">-</text><text class="terminal-190585949-r2" x="48.8" y="312.8" textLength="927.2" clip-path="url(#terminal-190585949-line-12)">sensor_samples(id,&#160;sample_id,&#160;sensor_name,&#160;metric_name,&#160;value,&#160;unit,&#160;source)</text><text class="terminal-190585949-r3" x="1305.4" y="312.8" textLength="12.2" clip-path="url(#terminal-190585949-line-12)">│</text><text class="terminal-190585949-r2" x="1317.6" y="312.8" textLength="12.2" clip-path="url(#terminal-190585949-line-12)">
+</text><text class="terminal-190585949-r3" x="0" y="337.2" textLength="12.2" clip-path="url(#terminal-190585949-line-13)">│</text><text class="terminal-190585949-r3" x="1305.4" y="337.2" textLength="12.2" clip-path="url(#terminal-190585949-line-13)">│</text><text class="terminal-190585949-r2" x="1317.6" y="337.2" textLength="12.2" clip-path="url(#terminal-190585949-line-13)">
+</text><text class="terminal-190585949-r3" x="0" y="361.6" textLength="12.2" clip-path="url(#terminal-190585949-line-14)">│</text><text class="terminal-190585949-r2" x="24.4" y="361.6" textLength="183" clip-path="url(#terminal-190585949-line-14)">Analysis&#160;goals:</text><text class="terminal-190585949-r3" x="1305.4" y="361.6" textLength="12.2" clip-path="url(#terminal-190585949-line-14)">│</text><text class="terminal-190585949-r2" x="1317.6" y="361.6" textLength="12.2" clip-path="url(#terminal-190585949-line-14)">
+</text><text class="terminal-190585949-r3" x="0" y="386" textLength="12.2" clip-path="url(#terminal-190585949-line-15)">│</text><text class="terminal-190585949-r4" x="24.4" y="386" textLength="24.4" clip-path="url(#terminal-190585949-line-15)">1.</text><text class="terminal-190585949-r2" x="48.8" y="386" textLength="683.2" clip-path="url(#terminal-190585949-line-15)">&#160;Identify&#160;the&#160;busiest&#160;time&#160;windows&#160;for&#160;the&#160;selected&#160;run.</text><text class="terminal-190585949-r3" x="1305.4" y="386" textLength="12.2" clip-path="url(#terminal-190585949-line-15)">│</text><text class="terminal-190585949-r2" x="1317.6" y="386" textLength="12.2" clip-path="url(#terminal-190585949-line-15)">
+</text><text class="terminal-190585949-r3" x="0" y="410.4" textLength="12.2" clip-path="url(#terminal-190585949-line-16)">│</text><text class="terminal-190585949-r4" x="24.4" y="410.4" textLength="24.4" clip-path="url(#terminal-190585949-line-16)">2.</text><text class="terminal-190585949-r2" x="48.8" y="410.4" textLength="963.8" clip-path="url(#terminal-190585949-line-16)">&#160;Rank&#160;the&#160;processes&#160;and&#160;commands&#160;most&#160;associated&#160;with&#160;high&#160;CPU&#160;and&#160;temperature.</text><text class="terminal-190585949-r3" x="1305.4" y="410.4" textLength="12.2" clip-path="url(#terminal-190585949-line-16)">│</text><text class="terminal-190585949-r2" x="1317.6" y="410.4" textLength="12.2" clip-path="url(#terminal-190585949-line-16)">
+</text><text class="terminal-190585949-r3" x="0" y="434.8" textLength="12.2" clip-path="url(#terminal-190585949-line-17)">│</text><text class="terminal-190585949-r4" x="24.4" y="434.8" textLength="24.4" clip-path="url(#terminal-190585949-line-17)">3.</text><text class="terminal-190585949-r2" x="48.8" y="434.8" textLength="622.2" clip-path="url(#terminal-190585949-line-17)">&#160;Separate&#160;steady&#160;background&#160;load&#160;from&#160;short&#160;spikes.</text><text class="terminal-190585949-r3" x="1305.4" y="434.8" textLength="12.2" clip-path="url(#terminal-190585949-line-17)">│</text><text class="terminal-190585949-r2" x="1317.6" y="434.8" textLength="12.2" clip-path="url(#terminal-190585949-line-17)">
+</text><text class="terminal-190585949-r3" x="0" y="459.2" textLength="12.2" clip-path="url(#terminal-190585949-line-18)">│</text><text class="terminal-190585949-r4" x="24.4" y="459.2" textLength="24.4" clip-path="url(#terminal-190585949-line-18)">4.</text><text class="terminal-190585949-r2" x="48.8" y="459.2" textLength="719.8" clip-path="url(#terminal-190585949-line-18)">&#160;Call&#160;out&#160;whether&#160;thermal&#160;or&#160;performance&#160;warnings&#160;appeared.</text><text class="terminal-190585949-r3" x="1305.4" y="459.2" textLength="12.2" clip-path="url(#terminal-190585949-line-18)">│</text><text class="terminal-190585949-r2" x="1317.6" y="459.2" textLength="12.2" clip-path="url(#terminal-190585949-line-18)">
+</text><text class="terminal-190585949-r3" x="0" y="483.6" textLength="12.2" clip-path="url(#terminal-190585949-line-19)">│</text><text class="terminal-190585949-r4" x="24.4" y="483.6" textLength="24.4" clip-path="url(#terminal-190585949-line-19)">5.</text><text class="terminal-190585949-r2" x="48.8" y="483.6" textLength="1000.4" clip-path="url(#terminal-190585949-line-19)">&#160;Provide&#160;a&#160;short&#160;conclusion&#160;with&#160;likely&#160;culprit&#160;processes&#160;and&#160;supporting&#160;evidence.</text><text class="terminal-190585949-r3" x="1305.4" y="483.6" textLength="12.2" clip-path="url(#terminal-190585949-line-19)">│</text><text class="terminal-190585949-r2" x="1317.6" y="483.6" textLength="12.2" clip-path="url(#terminal-190585949-line-19)">
+</text><text class="terminal-190585949-r3" x="0" y="508" textLength="12.2" clip-path="url(#terminal-190585949-line-20)">│</text><text class="terminal-190585949-r3" x="1305.4" y="508" textLength="12.2" clip-path="url(#terminal-190585949-line-20)">│</text><text class="terminal-190585949-r2" x="1317.6" y="508" textLength="12.2" clip-path="url(#terminal-190585949-line-20)">
+</text><text class="terminal-190585949-r3" x="0" y="532.4" textLength="12.2" clip-path="url(#terminal-190585949-line-21)">│</text><text class="terminal-190585949-r2" x="24.4" y="532.4" textLength="231.8" clip-path="url(#terminal-190585949-line-21)">Suggested&#160;workflow:</text><text class="terminal-190585949-r3" x="1305.4" y="532.4" textLength="12.2" clip-path="url(#terminal-190585949-line-21)">│</text><text class="terminal-190585949-r2" x="1317.6" y="532.4" textLength="12.2" clip-path="url(#terminal-190585949-line-21)">
+</text><text class="terminal-190585949-r3" x="0" y="556.8" textLength="12.2" clip-path="url(#terminal-190585949-line-22)">│</text><text class="terminal-190585949-r4" x="24.4" y="556.8" textLength="24.4" clip-path="url(#terminal-190585949-line-22)">1.</text><text class="terminal-190585949-r2" x="48.8" y="556.8" textLength="610" clip-path="url(#terminal-190585949-line-22)">&#160;Start&#160;with&#160;run&#160;1&#160;summary&#160;statistics&#160;and&#160;timeline.</text><text class="terminal-190585949-r3" x="1305.4" y="556.8" textLength="12.2" clip-path="url(#terminal-190585949-line-22)">│</text><text class="terminal-190585949-r2" x="1317.6" y="556.8" textLength="12.2" clip-path="url(#terminal-190585949-line-22)">
+</text><text class="terminal-190585949-r3" x="0" y="581.2" textLength="12.2" clip-path="url(#terminal-190585949-line-23)">│</text><text class="terminal-190585949-r4" x="24.4" y="581.2" textLength="24.4" clip-path="url(#terminal-190585949-line-23)">2.</text><text class="terminal-190585949-r2" x="48.8" y="581.2" textLength="817.4" clip-path="url(#terminal-190585949-line-23)">&#160;Inspect&#160;samples&#160;with&#160;the&#160;highest&#160;busy&#160;CPU&#160;and&#160;highest&#160;temperature.</text><text class="terminal-190585949-r3" x="1305.4" y="581.2" textLength="12.2" clip-path="url(#terminal-190585949-line-23)">│</text><text class="terminal-190585949-r2" x="1317.6" y="581.2" textLength="12.2" clip-path="url(#terminal-190585949-line-23)">
+</text><text class="terminal-190585949-r3" x="0" y="605.6" textLength="12.2" clip-path="url(#terminal-190585949-line-24)">│</text><text class="terminal-190585949-r4" x="24.4" y="605.6" textLength="24.4" clip-path="url(#terminal-190585949-line-24)">3.</text><text class="terminal-190585949-r2" x="48.8" y="605.6" textLength="976" clip-path="url(#terminal-190585949-line-24)">&#160;Join&#160;process_samples&#160;with&#160;commands&#160;to&#160;aggregate&#160;by&#160;command_hash&#160;and&#160;short_name.</text><text class="terminal-190585949-r3" x="1305.4" y="605.6" textLength="12.2" clip-path="url(#terminal-190585949-line-24)">│</text><text class="terminal-190585949-r2" x="1317.6" y="605.6" textLength="12.2" clip-path="url(#terminal-190585949-line-24)">
+</text><text class="terminal-190585949-r3" x="0" y="630" textLength="12.2" clip-path="url(#terminal-190585949-line-25)">│</text><text class="terminal-190585949-r4" x="24.4" y="630" textLength="24.4" clip-path="url(#terminal-190585949-line-25)">4.</text><text class="terminal-190585949-r2" x="48.8" y="630" textLength="988.2" clip-path="url(#terminal-190585949-line-25)">&#160;Compare&#160;hot&#160;samples&#160;against&#160;adjacent&#160;cooler&#160;samples&#160;to&#160;find&#160;recurring&#160;offenders.</text><text class="terminal-190585949-r3" x="1305.4" y="630" textLength="12.2" clip-path="url(#terminal-190585949-line-25)">│</text><text class="terminal-190585949-r2" x="1317.6" y="630" textLength="12.2" clip-path="url(#terminal-190585949-line-25)">
+</text><text class="terminal-190585949-r3" x="0" y="654.4" textLength="12.2" clip-path="url(#terminal-190585949-line-26)">│</text><text class="terminal-190585949-r4" x="24.4" y="654.4" textLength="24.4" clip-path="url(#terminal-190585949-line-26)">5.</text><text class="terminal-190585949-r2" x="48.8" y="654.4" textLength="1085.8" clip-path="url(#terminal-190585949-line-26)">&#160;Prefer&#160;quoting&#160;concrete&#160;timestamps,&#160;sample&#160;ids,&#160;avg_cpu,&#160;peak_cpu,&#160;and&#160;peak&#160;temperature.</text><text class="terminal-190585949-r3" x="1305.4" y="654.4" textLength="12.2" clip-path="url(#terminal-190585949-line-26)">│</text><text class="terminal-190585949-r2" x="1317.6" y="654.4" textLength="12.2" clip-path="url(#terminal-190585949-line-26)">
+</text><text class="terminal-190585949-r3" x="0" y="678.8" textLength="1317.6" clip-path="url(#terminal-190585949-line-27)">╰──────────────────────────────────────────────────────────────────────────────────────────────────────────╯</text><text class="terminal-190585949-r2" x="1317.6" y="678.8" textLength="12.2" clip-path="url(#terminal-190585949-line-27)">
+</text>
+    </g>
+    </g>
+</svg>

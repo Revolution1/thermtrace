@@ -1,0 +1,28 @@
+[project]
+name = "thermtrace"
+version = "0.1.0"
+description = "Structured macOS process and thermal monitor"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "psutil>=6.1,<8",
+  "textual>=0.79,<9",
+]
+
+[project.scripts]
+thermtrace = "thermtrace.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["thermtrace"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
